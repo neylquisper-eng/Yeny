@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080719"><title>Mi universo, Yenycita 🪐</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;min-height:100vh;overflow-x:hidden;background:#070716;color:#fff4fb;font-family:Georgia,"Times New Roman",serif}
+#space{position:fixed;inset:0;overflow:hidden;pointer-events:none;background:radial-gradient(ellipse at 50% 42%,#3b1d57 0%,#191333 32%,#09091d 66%,#04040d 100%)}
+.nebula{position:absolute;width:75vw;height:75vw;max-width:850px;max-height:850px;border-radius:50%;filter:blur(55px);opacity:.25;animation:nebula 18s ease-in-out infinite alternate}.n1{background:#a33f9c;top:-30%;left:-20%}.n2{background:#354db1;right:-30%;bottom:-30%;animation-delay:-8s}
+@keyframes nebula{to{transform:translate(10%,12%) scale(1.2)}}.star{position:absolute;width:2px;height:2px;background:#fff;border-radius:50%;box-shadow:0 0 7px 1px #d9d5ff;animation:twinkle var(--d) ease-in-out infinite;opacity:.6}
+@keyframes twinkle{0%,100%{opacity:.2;transform:scale(.7)}50%{opacity:1;transform:scale(1.6)}}.shooting{position:absolute;width:110px;height:1px;background:linear-gradient(90deg,#fff,transparent);transform:rotate(-35deg);opacity:0;animation:shoot 8s linear infinite}
+@keyframes shoot{0%,75%{opacity:0;transform:translate(0,0) rotate(-35deg)}78%{opacity:1}88%{opacity:0;transform:translate(-230px,150px) rotate(-35deg)}100%{opacity:0}}
+main{position:relative;z-index:1;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:30px 15px}
+.panel{width:min(100%,600px);text-align:center;padding:30px 23px 34px;border:1px solid #ffffff25;border-radius:30px;background:linear-gradient(145deg,#ffffff12,#ffffff06);box-shadow:0 25px 100px #0009;backdrop-filter:blur(9px)}
+.kicker{font:11px system-ui,sans-serif;letter-spacing:.3em;text-transform:uppercase;color:#d8c5f5}h1{font-size:clamp(34px,8vw,55px);font-weight:normal;line-height:1.08;margin:15px 0 8px;text-shadow:0 0 25px #dc9dff77}
+.subtitle{font:14px/1.7 system-ui,sans-serif;color:#e1d5ef;margin:0 auto 8px;max-width:390px}
+.datebox,.countbox{margin:18px auto 0;padding:14px 15px;border:1px solid #ffffff24;border-radius:17px;background:#100e23a8;max-width:440px}
+.label{font:10px system-ui,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#cdb9e8}.date{font-size:22px;color:#ffe0f0;margin-top:7px}
+.count-title{font:14px system-ui,sans-serif;color:#f2d8ee;margin:0 0 12px}.count{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.unit{padding:10px 3px;border-radius:12px;background:#ffffff0d;border:1px solid #ffffff16}.num{display:block;font:26px system-ui,sans-serif;color:#fff}.unit small{font:10px system-ui,sans-serif;color:#cdb9e8}
+.planet-wrap{height:218px;display:grid;place-items:center;position:relative;margin:0 auto}.planet{position:relative;width:142px;height:142px;border-radius:50%;background:radial-gradient(circle at 32% 28%,#ffe4c6 0%,#d6a2b4 18%,#a76a9c 43%,#624c91 68%,#292653 100%);box-shadow:inset -17px -13px 28px #09091caa,0 0 40px #ca9ce977,0 0 90px #9d73d455;animation:planetFloat 5s ease-in-out infinite}
+.planet:before{content:"";position:absolute;left:-47px;top:49px;width:235px;height:55px;border:12px solid #d8b5e4;border-left-color:#9b78bd;border-right-color:#f1c9d9;border-radius:50%;transform:rotate(-17deg);box-shadow:0 0 17px #e9c8ff66}
+.planet:after{content:"";position:absolute;left:-44px;top:55px;width:230px;height:44px;border:5px solid #8766aa;border-top-color:transparent;border-radius:50%;transform:rotate(-17deg);opacity:.8}
+@keyframes planetFloat{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-10px) rotate(4deg)}}
+.orbit{position:absolute;width:218px;height:218px;border:1px solid #ffffff22;border-radius:50%;animation:spin 24s linear infinite}.orbit:after{content:"✦";position:absolute;top:15px;left:36px;color:#fff0b9;text-shadow:0 0 12px #fff}
+@keyframes spin{to{transform:rotate(360deg)}}.constellation{font:12px system-ui,sans-serif;letter-spacing:.18em;color:#f6d7ee;margin:4px 0 18px}
+button{border:1px solid #ffffff40;border-radius:999px;padding:14px 24px;background:linear-gradient(110deg,#e9b2d0,#c5b0f4);color:#24142e;font:600 14px system-ui,sans-serif;cursor:pointer;box-shadow:0 8px 30px #d58cbd44;transition:.2s}button:hover{transform:translateY(-2px);filter:brightness(1.08)}
+.message{display:none;margin:24px auto 0;max-width:470px;padding:23px 20px;border-radius:20px;text-align:left;background:#100e23c9;border:1px solid #ffffff26;animation:reveal 1s ease both}.message.show{display:block}.message p{font-size:16px;line-height:1.8;margin:0 0 16px;color:#fff0f6}.message p:last-child{margin:0}.signature{text-align:center!important;color:#ffd6ec!important;font-size:18px!important;margin-top:22px!important}
+.endline{font:12px system-ui,sans-serif;color:#c9b9dd;margin-top:24px}@keyframes reveal{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:420px){.panel{padding:26px 16px}.planet-wrap{height:205px}.message{padding:19px 16px}.num{font-size:22px}}
+</style></head>
+<body><div id="space"><div class="nebula n1"></div><div class="nebula n2"></div></div>
+<main><section class="panel">
+<div class="kicker">Un pequeño universo hecho para ti</div>
+<h1>Bienvenida a<br>mi universo</h1>
+<p class="subtitle">Mi querida Yenycita, entre tantas estrellas, quería regalarte un rinconcito de mi cielo. ✨</p>
+<div class="datebox"><div class="label">Nuestra historia comenzó</div><div class="date">01 / 05 / 2026 🪐</div></div>
+<div class="countbox"><p class="count-title">La cuenta regresiva para nuestros 7 meses ❤️</p><div class="count" aria-live="polite">
+<div class="unit"><span class="num" id="days">--</span><small>DÍAS</small></div>
+<div class="unit"><span class="num" id="hours">--</span><small>HORAS</small></div>
+<div class="unit"><span class="num" id="minutes">--</span><small>MINUTOS</small></div>
+<div class="unit"><span class="num" id="seconds">--</span><small>SEGUNDOS</small></div>
+</div><div class="label" id="countNote" style="margin-top:12px">01 / 12 / 2026 · 7 meses juntos</div></div>
+<div class="planet-wrap"><div class="orbit"></div><div class="planet"></div></div>
+<div class="constellation">N ✦ Y &nbsp; · &nbsp; DOS ESTRELLAS, UN MISMO CIELO</div>
+<button id="open">Descubre lo que quiero decirte ❤️</button>
+<article class="message" id="message" aria-live="polite">
+<p>Mi querida Yenycita, quiero que sepas que te amo muchísimo. A veces me duele cuando nos ponemos tan distintos, cuando pasamos de estar cerquita y querernos tanto a sentirnos alejados.</p>
+<p>No espero que nunca tengamos problemas, porque sé que somos dos personas diferentes, pero sí quisiera que nunca dejemos de cuidarnos, de hablarnos con cariño y de recordar por qué nos elegimos.</p>
+<p class="signature"><strong>TE AMO YENY.</strong><br>Y aunque a veces no encuentre las palabras correctas, mi amor por ti sigue siendo el mismo que la primera vez. 🪐❤️</p>
+</article><div class="endline">En este universo, siempre tendrás un lugar especial. 🪐</div>
+</section></main>
+<script>
+const space=document.getElementById('space');
+for(let i=0;i<145;i++){const s=document.createElement('i');s.className='star';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.setProperty('--d',(2+Math.random()*4)+'s');s.style.animationDelay=(-Math.random()*5)+'s';space.appendChild(s)}
+for(let i=0;i<3;i++){const sh=document.createElement('i');sh.className='shooting';sh.style.top=(10+Math.random()*65)+'%';sh.style.left=(35+Math.random()*60)+'%';sh.style.animationDelay=(i*4-2)+'s';space.appendChild(sh)}
+// Cuenta regresiva hasta el 1 de diciembre de 2026 a las 00:00, hora de Perú.
+const target=new Date('2026-12-01T00:00:00-05:00').getTime();
+function updateCountdown(){let diff=target-Date.now();if(diff<=0){['days','hours','minutes','seconds'].forEach(id=>document.getElementById(id).textContent='00');document.getElementById('countNote').textContent='¡Hoy cumplimos 7 meses! ❤️';return}
+const d=Math.floor(diff/86400000);diff%=86400000;const h=Math.floor(diff/3600000);diff%=3600000;const m=Math.floor(diff/60000);const s=Math.floor((diff%60000)/1000);
+document.getElementById('days').textContent=String(d).padStart(2,'0');document.getElementById('hours').textContent=String(h).padStart(2,'0');document.getElementById('minutes').textContent=String(m).padStart(2,'0');document.getElementById('seconds').textContent=String(s).padStart(2,'0')}
+updateCountdown();setInterval(updateCountdown,1000);
+document.getElementById('open').addEventListener('click',()=>{document.getElementById('message').classList.add('show');document.getElementById('open').textContent='Un mensaje desde mi corazón ❤️';document.getElementById('open').disabled=true;document.getElementById('message').scrollIntoView({behavior:'smooth',block:'nearest'})});
+</script></body></html>
